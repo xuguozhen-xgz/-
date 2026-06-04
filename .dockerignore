@@ -1,0 +1,15 @@
+.git
+.Rhistory
+.RData
+.Rproj.user
+*.rds
+*.Rds
+*.RDS
+*.h5ad
+*.loom
+*.mtx
+*.mtx.gz
+*.tsv.gz
+*.csv
+outputs/
+results/
